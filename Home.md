@@ -4,6 +4,8 @@ Here you can find information about all features and instructions for using the 
 
 ## Package sets
 
+![Packages](http://betonquest.betoncraft.pl/editor/package.png)
+
 All packages are contained in a "package set". It represents a single server, which can have multiple packages. Cross-package suggestions for events, conditions etc. in a set don't mix with other loaded sets. That way you can edit quests for many servers at once.
 
 To create a new set, select `File > New > Set`. A window asking for set's name will appear. After you enter the name, new set will be created with a default empty package with the same name. You can add new packages by selecting `File > New > Package` now.
@@ -20,13 +22,17 @@ You can also export the set directly to your server. To do that you need to crea
 
 ## Main tab
 
-On the right you have 5 tabs. First one is `Main`. It is responsible for editing information stored in _main.yml_ file - NPC bindings (connections between NPCs and conversations), global variables, static events, global locations, quest cancelers and lines on the main page of the journal.
+![Main tab](http://betonquest.betoncraft.pl/editor/maintab.png)
 
-Each type of data has its buttons: `Add` creates new empty object, `Edit` edits currently selected object and `Delete` deletes it. You can also use keyboard shortcuts: `Ctrl+N` to add, `Enter` to edit, `Delete` to delete, arrows to navigate objects and `Tab` to select other data types.
+On the right you have 5 tabs. First one is `Main`. It is responsible for editing information stored in _main.yml_ file -  global variables, static events, global locations, quest cancelers, lines on the main page of the journal and compass targets.
+
+Each type of data has its buttons: `Add` creates new empty object, `Edit` edits currently selected object and `Delete` deletes it. You can also use keyboard shortcuts: `Ctrl+N` to add, `Enter` to edit (you can also double click the list item), `Delete` to delete, arrows to navigate objects and `Tab` to select other data types.
 
 ## Conversations tab
 
-To create a new conversation click on the `Add` button and type the name. Choosing displayed conversation can be done with the choice box on the left. `Edit` button changes the name of the conversation and `Delete` simply deletes it. On top right there is a `Stop` box. Selecting it will modify "stop" option.
+![Conversations tab](http://betonquest.betoncraft.pl/editor/conversations.png)
+
+To create a new conversation click on the `Add` button and type the name. Choosing displayed conversation can be done with the choice box on the left. `Edit` button changes the name of the conversation and `Delete` simply deletes it. The big button `NPC bindings` lets you define Citizens or clay block NPCs connected with this conversation. On top right there is a `Stop` box. Selecting it will modify "stop" option.
 
 A conversation is displayed on the left side of the screen, and selected option is displayed on the right. Each conversation needs NPC's name (text field on top left) and at least one NPC option. It is automatically created when you add new conversation. Name field is red if empty to indicate that you need to fill it.
 
@@ -38,17 +44,23 @@ At the bottom there are two vertical lists: NPC options and player options. To d
 
 On the left half of the screen there is displayed currently selected option. You can add events and conditions with appropriate buttons - rules are the same as with starting options and final events. The only difference is that you can negate conditions by selecting the boxes near their names. If there is an exclamation mark, the condition is negated. You can also do that by pressing `Ctrl+I` while having the condition selected.
 
-On the bottom there is a list of pointers. You can add new pointers by typing their name in the autocomplete field. Reordering can be done by dragging the pointers. If you delete an option, all pointers are automatically removed for you. On the right there is a list of options which point to currently selected option. You can double click on any pointer to display this option.
+On the bottom there is a list of pointers. You can add new pointers by typing their name in the autocomplete field. Hitting `Enter` twice here will switch you to newly created option. Reordering can be done by dragging the pointers. If you delete an option, all pointers are automatically removed for you. On the right there is a list of options which point to currently selected option. You can double click on any pointer to display this option.
 
 ## Events, conditions and objectives tab
 
-This tab displays all events, conditions and objectives in the package. You can view, add, edit, delete and reorder them here. `Add` button adds new object, `Edit` edits it and `Delete` removes. You can also use `Ctrl+N`, `Enter` and `Delete` instead.
+![ECO tab](http://betonquest.betoncraft.pl/editor/eco.png)
+
+This tab displays all events, conditions and objectives in the package. You can view, add, edit, delete and reorder them here. `Add` button adds new object, `Edit` edits it and `Delete` removes. You can also use `Ctrl+N`, `Enter`/double click and `Delete` instead.
 
 ## Other tab
+
+![Other tab](http://betonquest.betoncraft.pl/editor/other.png)
 
 "Other" tab displays items and journal entries. It works exactly like "Events, conditions and objectives" tab.
 
 ## Translations
+
+![Translations tab](http://betonquest.betoncraft.pl/editor/translations.png)
 
 This tab allows you to manage default language of the package and easily translate it to other languages.
 
